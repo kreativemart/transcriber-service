@@ -1,0 +1,10 @@
+  services:
+    transcriber:
+      build: .
+      volumes:
+        - ./input:/app/input:ro
+        - ./output:/app/output
+        - whisper_cache:/root/.cache/whisper
+
+  volumes:
+    whisper_cache:

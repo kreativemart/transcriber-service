@@ -1,0 +1,13 @@
+{
+  "name": "transcriber-service",
+  "version": "0.0.1",
+  "description": "a service that transcribes audio files to text",
+  "scripts": {
+    "start": "node src/cli.js",
+    "test": "node --test"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "module"
+}
